@@ -1,0 +1,89 @@
+<!doctype html><html lang="sq"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DADA — Admin</title><link rel="stylesheet" href="/style.css"><style>
+body{background:#f2f6f3}.adminwrap{max-width:1400px;margin:auto;padding:35px 4vw}.adminhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}.adminhead h1{font:38px 'Playfair Display';color:var(--brown)}.adminlayout{display:grid;grid-template-columns:230px 1fr;gap:25px}.side{background:#203f39;color:#edf4ef;padding:20px;height:max-content;position:sticky;top:100px}.side button{display:block;width:100%;padding:14px 12px;text-align:left;background:none;border:0;color:#d9e8df;font-size:12px;border-bottom:1px solid #ffffff14}.side button.active,.side button:hover{background:#ffffff15;color:var(--gold)}.panel{background:#fffdf8;padding:28px;min-height:620px;box-shadow:var(--shadow)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:24px}.stat{padding:20px;background:#f5ead7}.stat small{color:#806d56;font-size:10px;text-transform:uppercase;letter-spacing:1px}.stat strong{display:block;font:30px 'Playfair Display';margin-top:10px;color:var(--brown)}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.primary{background:var(--brown);color:#fff4df;border:0;padding:13px 18px;font-size:11px;letter-spacing:1px}.table{width:100%;min-width:920px;border-collapse:collapse;font-size:12px}.table th,.table td{padding:13px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}.table th{color:#866d4c;font-size:10px;text-transform:uppercase;letter-spacing:1px}.thumb{width:55px;height:55px;object-fit:cover}.actions{display:flex;gap:6px;flex-wrap:wrap}.actions button{border:1px solid var(--line);background:#fff;padding:7px 9px;font-size:10px}.login{max-width:430px;margin:10vh auto;background:#fffdf8;padding:42px;box-shadow:var(--shadow)}.login h1{font:38px 'Playfair Display';color:var(--brown)}.hidden{display:none!important}.adminmodal{position:fixed;inset:0;background:#1c140edb;z-index:99;display:none;align-items:center;justify-content:center;padding:20px}.adminmodal.show{display:flex}.adminform{background:#fffaf1;padding:30px;width:min(760px,100%);max-height:92vh;overflow:auto;position:relative}.adminform h2{font:32px 'Playfair Display'}.adminform .formgrid{grid-template-columns:1fr 1fr}.adminform .field.full{grid-column:1/-1}.notice{font-size:12px;color:#88745c;line-height:1.7}.danger{color:#9c3c2b!important}@media(max-width:800px){.adminlayout{grid-template-columns:1fr}.side{position:static;display:grid;grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.panel{padding:18px;overflow:auto}}@media(max-width:520px){.adminform .formgrid{grid-template-columns:1fr}.side{grid-template-columns:1fr 1fr}.adminhead h1{font-size:28px}}
+</style><style>
+body{background:#f8f7f3!important;color:#38332d}.adminwrap{color:#38332d}.adminhead h1{color:#315b52}
+.panel,.login,.adminform{background:#fff!important;color:#38332d!important;border:1px solid #e9e3d9;box-shadow:0 18px 55px rgba(60,45,30,.08)}
+.side{background:#f0ece5;border:1px solid #e5ddd1}.side button{color:#665849;border-color:#ded6ca}.side button.active,.side button:hover{background:#fff;color:#315b52}
+.stat{background:#f5f1e9;border:1px solid #ebe4d9}.stat small{color:#837565}.stat strong{color:#315b52}
+.table th,.table td{border-color:#e9e3d9;color:#50473e}.table th{color:#9b805c}
+.table td input,.table td select{background:#fff;color:#38332d;border:1px solid #ded6ca}
+.actions button{background:#fff;color:#315b52;border-color:#ded6ca}.notice{color:#81776b}
+.adminform h2,.login h1{color:#315b52}.danger{color:#a23d32!important}
+input,textarea,select{color:#38332d!important;background:#fff!important}
+@media(max-width:800px){.side{position:static}}
+
+/* Soft ivory, light-grey and muted red accents */
+:root{--brown:#315b52;--gold:#8aa99c;--cream:#f7f3f0;--ink:#403b39;--line:#e2dcd8}
+.adminhead h1,.login h1{color:#203f39!important}.primary{background:#315b52!important;color:white!important}.side button.active,.side button:hover{background:#fff!important;color:#315b52!important}.stat strong{color:#315b52!important}.stat{background:#e5eee8!important}.side{background:#e5eee8!important}
+@media(max-width:520px){.adminwrap{padding:18px 4vw}.adminhead{align-items:flex-start;gap:12px;flex-wrap:wrap}.side button{font-size:11px;padding:11px 7px}.stats{grid-template-columns:1fr 1fr}.panel{padding:14px}.login{margin:5vh 4vw;padding:28px}.adminform{padding:18px}}\n
+/* Admin responsive + accessibility refinements */
+.adminwrap{width:100%;min-width:0}
+.adminlayout,.panel,.adminform{min-width:0}
+.panel{overflow:hidden}
+.panel>div[style*="overflow:auto"]{max-width:100%;overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+.table th,.table td{white-space:normal;overflow-wrap:anywhere}
+.field label{color:#315b52!important;font-weight:700;font-size:11px}
+input,textarea,select{color:#263a35!important;background:#fff!important;border:1px solid #bdcec5!important}
+input::placeholder,textarea::placeholder{color:#687a73!important;opacity:1}
+input:focus,textarea:focus,select:focus{outline:2px solid #6d9b89!important;outline-offset:1px}
+.side button{min-width:0;overflow-wrap:anywhere}
+.adminhead>div:last-child{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){
+ .adminwrap{padding:22px 4vw}
+ .adminlayout{grid-template-columns:minmax(0,1fr);gap:14px}
+ .side{position:static;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:10px}
+ .side button{border:1px solid #d9e3dc;border-radius:5px;text-align:center;padding:12px 7px;font-size:11px}
+ .panel{min-height:0;padding:18px}
+ .toolbar{align-items:flex-start;flex-wrap:wrap}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .adminwrap{padding:15px 3vw}
+ .adminhead{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:18px}
+ .adminhead>div:last-child{width:100%;justify-content:space-between}
+ .adminhead h1{font-size:27px}
+ .side{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .side button{font-size:10px;padding:11px 5px}
+ .panel{padding:13px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .stat{padding:13px}
+ .stat strong{font-size:25px}
+ .toolbar h2,.panel h2{font-size:25px!important}
+ .adminmodal{padding:8px;align-items:flex-end}
+ .adminform{width:100%;max-height:94dvh;padding:18px;border-radius:10px}
+ .adminform .formgrid{grid-template-columns:minmax(0,1fr)}
+ .adminform .field.full{grid-column:auto}
+ .login{margin:4vh 3vw;padding:24px}
+ .actions{min-width:145px}
+}
+
+/* Admin text-only contrast pass — preserve all existing backgrounds */
+body,.adminwrap,.adminlayout,.panel,.login,.adminform{color:#eadfc9}
+.adminhead h1,.adminhead .eyebrow,.panel h2,.adminform h2,.login h1{color:#ead7b2}
+.panel p,.notice,.table td,.side button,.actions button{color:#c9c0b1}
+.field label,.eyebrow,.table th,.stat small{color:#d9b875}
+.stat strong{color:#ead7b2}
+input,textarea,select,.table td input,.table td select,.table td textarea{color:#f0e6d5!important}
+input::placeholder,textarea::placeholder{color:#c5bbaa!important;opacity:1!important}
+.danger{color:#f09a88!important}
+.login .eyebrow{color:#d9b875}
+</style><style>
+/* Final admin mobile layout */
+@media(max-width:760px){
+ .adminwrap{width:100%;padding:18px 12px!important;}
+ .adminlayout{display:grid;grid-template-columns:minmax(0,1fr)!important;gap:14px!important;}
+ .side{position:static!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px;padding:10px!important;}
+ .side button{min-width:0;text-align:center;padding:11px 6px!important;font-size:10px!important;overflow-wrap:anywhere;}
+ .panel{min-width:0;overflow-x:auto;padding:14px!important;}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;}
+ .toolbar{align-items:flex-start;flex-wrap:wrap;}
+ .table{min-width:760px;}
+ .adminhead{align-items:flex-start;flex-wrap:wrap;gap:12px;}
+ .adminhead>div:last-child{display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+ .adminform{width:100%;max-width:100%;padding:18px!important;max-height:94dvh;overflow:auto;}
+ .adminform .formgrid{grid-template-columns:minmax(0,1fr)!important;}
+}
+@media(max-width:420px){.adminwrap{padding:14px 8px!important}.side{grid-template-columns:repeat(2,minmax(0,1fr))!important}.panel{padding:10px!important}.stat{padding:11px!important}.login{margin:4vh 8px!important;padding:22px!important}}
+</style></head><body><div id="login" class="login"><div class="eyebrow">DADA Art Gallery</div><h1>Admin Panel</h1><p class="notice">Kyçuni për të menaxhuar galerinë, veprat, porositë dhe përmbajtjen.</p><form id="loginForm"><div class="field"><label>Email</label><input name="email" type="email" required value="admin@dada.gallery"></div><div class="field"><label>Fjalëkalimi</label><input name="password" type="password" required></div><button class="goldbtn">Kyçu në panel ↗</button><p id="loginError" class="danger"></p></form></div>
+<div id="app" class="adminwrap hidden"><header class="adminhead"><div><div class="eyebrow">Menaxhimi i galerisë</div><h1>DADA <i>Admin</i></h1></div><div><a class="textlink" href="/" target="_blank">Shiko faqen ↗</a>　<button class="primary" id="logout">Dil</button></div></header><div class="adminlayout"><aside class="side" id="menu"><button data-tab="dashboard" class="active">◈　Përmbledhje</button><button data-tab="artworks">▧　Veprat artistike</button><button data-tab="categories">▦　Kategoritë</button><button data-tab="exhibitions">▣　Ekspozitat</button><button data-tab="products">◇　Produktet</button><button data-tab="banners">▤　Banner-at</button><button data-tab="orders">▣　Porositë</button><button data-tab="messages">✉　Mesazhet</button><button data-tab="settings">⚙　Të dhënat e galerisë</button></aside><main class="panel" id="content"></main></div></div>
+<div class="adminmodal" id="editor"><form class="adminform" id="editForm"><button type="button" class="close" id="closeEditor">×</button><div class="eyebrow">Menaxhimi i përmbajtjes</div><h2 id="formTitle">Shto përmbajtje</h2><div id="formFields" class="formgrid"></div><p class="notice">Fotografitë pranohen JPG, PNG, WEBP, GIF; videot MP4, WEBM ose MOV. Maksimumi 50 MB.</p><button class="goldbtn">Ruaj ndryshimet ↗</button></form></div><div class="toast" id="toast"></div><script src="/admin.js"></script></body></html>
